@@ -8,8 +8,10 @@ So we have the following API layers:
 
 # Navigation API
 | URL | Method | Parameters | Description | 
--------
-| /api/devices | GET | | Returns the list of registered devices
+|-----|--------|------------|-------------|
+| /api/devices | GET | | Returns the list of registered devices |
+| /api/devices/{name} | GET | | Returns the request device |
+| | POST | @Body | Add device from request body to configuration |
 
 # Simple API
 ## Devices
