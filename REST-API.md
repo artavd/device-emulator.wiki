@@ -6,10 +6,15 @@ So we have the following API layers:
 * **Layer-2 API** (or Extended API) - methods supported only by server
 * **Auth API** - methods which used to authentication / authorization / personalization
 
-# Simple REST API
+# Navigation API
+| URL | Method | Parameters | Description | 
+-------
+| /api/devices | GET | | Returns the list of registered devices
+
+# Simple API
 ## Devices
 ## Ports
 ## Dispatch
 
-# Extended REST API
+# Extended API
 # Auth API
